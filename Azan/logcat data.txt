@@ -1,0 +1,50 @@
+2025-09-03 15:47:26.116 17623-17623 ziparchive              com.example.azan                     W  Unable to open '/data/app/~~BrptSsHMkJSYNtGdjH3vxQ==/com.example.azan-BK-bbyQMP8w8VBARRmdhWg==/base.dm': No such file or directory
+2025-09-03 15:47:26.117 17623-17623 ziparchive              com.example.azan                     W  Unable to open '/data/app/~~BrptSsHMkJSYNtGdjH3vxQ==/com.example.azan-BK-bbyQMP8w8VBARRmdhWg==/base.dm': No such file or directory
+2025-09-03 15:47:26.352 17623-17623 nativeloader            com.example.azan                     D  Configuring clns-7 for other apk /data/app/~~BrptSsHMkJSYNtGdjH3vxQ==/com.example.azan-BK-bbyQMP8w8VBARRmdhWg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~BrptSsHMkJSYNtGdjH3vxQ==/com.example.azan-BK-bbyQMP8w8VBARRmdhWg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.azan
+2025-09-03 15:47:26.361 17623-17623 CompatChangeReporter    com.example.azan                     D  Compat change id reported: 202956589; UID 10216; state: ENABLED
+2025-09-03 15:47:26.389 17623-17623 GraphicsEnvironment     com.example.azan                     V  Currently set values for:
+2025-09-03 15:47:26.389 17623-17623 GraphicsEnvironment     com.example.azan                     V    angle_gl_driver_selection_pkgs=[]
+2025-09-03 15:47:26.389 17623-17623 GraphicsEnvironment     com.example.azan                     V    angle_gl_driver_selection_values=[]
+2025-09-03 15:47:26.389 17623-17623 GraphicsEnvironment     com.example.azan                     V  Global.Settings values are invalid: number of packages: 0, number of values: 0
+2025-09-03 15:47:26.390 17623-17623 GraphicsEnvironment     com.example.azan                     V  Neither updatable production driver nor prerelease driver is supported.
+2025-09-03 15:47:26.467 17623-17623 CompatChangeReporter    com.example.azan                     D  Compat change id reported: 279646685; UID 10216; state: ENABLED
+2025-09-03 15:47:26.517 17623-17623 AzanForegroundService   com.example.azan                     D  Service onCreate
+2025-09-03 15:47:26.521 17623-17623 AzanForegroundService   com.example.azan                     D  Notification channel created for foreground service
+2025-09-03 15:47:26.532 17623-17623 AzanForegroundService   com.example.azan                     D  Wake lock acquired
+2025-09-03 15:47:26.533 17623-17623 AzanForegroundService   com.example.azan                     D  Service onStartCommand
+2025-09-03 15:47:26.569 17623-17623 AndroidRuntime          com.example.azan                     D  Shutting down VM
+2025-09-03 15:47:26.577 17623-17623 AndroidRuntime          com.example.azan                     E  FATAL EXCEPTION: main (Ask Gemini)
+                                                                                                    Process: com.example.azan, PID: 17623
+                                                                                                    java.lang.RuntimeException: Unable to start service com.example.azan.service.AzanForegroundService@ba7e798 with Intent { cmp=com.example.azan/.service.AzanForegroundService }: android.app.MissingForegroundServiceTypeException: Starting FGS without a type  callerApp=ProcessRecord{18f425 17623:com.example.azan/u0a216} targetSDK=35
+                                                                                                    	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:5165)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mhandleServiceArgs(Unknown Source:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2469)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:107)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:232)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+                                                                                                    Caused by: android.app.MissingForegroundServiceTypeException: Starting FGS without a type  callerApp=ProcessRecord{18f425 17623:com.example.azan/u0a216} targetSDK=35
+                                                                                                    	at android.app.MissingForegroundServiceTypeException$1.createFromParcel(MissingForegroundServiceTypeException.java:53)
+                                                                                                    	at android.app.MissingForegroundServiceTypeException$1.createFromParcel(MissingForegroundServiceTypeException.java:49)
+                                                                                                    	at android.os.Parcel.readParcelableInternal(Parcel.java:5075)
+                                                                                                    	at android.os.Parcel.readParcelable(Parcel.java:5057)
+                                                                                                    	at android.os.Parcel.createExceptionOrNull(Parcel.java:3237)
+                                                                                                    	at android.os.Parcel.createException(Parcel.java:3226)
+                                                                                                    	at android.os.Parcel.readException(Parcel.java:3209)
+                                                                                                    	at android.os.Parcel.readException(Parcel.java:3151)
+                                                                                                    	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:7193)
+                                                                                                    	at android.app.Service.startForeground(Service.java:776)
+                                                                                                    	at com.example.azan.service.AzanForegroundService.onStartCommand(AzanForegroundService.kt:50)
+                                                                                                    	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:5147)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mhandleServiceArgs(Unknown Source:0) 
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2469) 
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:107) 
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:232) 
+                                                                                                    	at android.os.Looper.loop(Looper.java:317) 
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705) 
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method) 
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580) 
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886) 
